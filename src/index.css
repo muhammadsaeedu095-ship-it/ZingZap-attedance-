@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0875DF;
+  --primary-dark: #1455A5;
+  --navy: #0C2854;
+  --background: #F7FAFE;
+  --surface: #FFFFFF;
+  --light-blue: #E7F1FC;
+  --present: #20B45A;
+  --absent: #F04458;
+  --leave: #F4B942;
+  --text: #334155;
+  --muted: #718096;
+  --border: #DCE8F5;
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-primary: #0875DF;
+  --color-brand-deep-royal: #1455A5;
+  --color-brand-navy: #0C2854;
+  --color-brand-soft-blue: #E7F1FC;
+  --color-brand-bg: #F7FAFE;
+  --color-brand-surface: #FFFFFF;
+  --color-status-present: #20B45A;
+  --color-status-absent: #F04458;
+  --color-status-leave: #F4B942;
+  --color-status-success-light: #E9F8EF;
+  --color-status-error-light: #FFF0F1;
+  --color-status-warning-light: #FFF7E5;
+  --color-card-border: #DCE8F5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color-scheme: light;
+    background-color: var(--background);
+  }
+
+  body {
+    background-color: #F7FAFE;
+    color: #334155;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

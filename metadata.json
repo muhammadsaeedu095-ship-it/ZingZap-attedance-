@@ -1,0 +1,8 @@
+{
+  "name": "ClassWise",
+  "description": "Professional digital attendance register for schools, colleges, and diploma institutions with permanent codes, 4-screen roll call, student behavior tracking, and secure Principal Locker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
